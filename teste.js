@@ -1,5 +1,5 @@
 if (age > 18) {
-    console.log("vous etes majeure");
+    console.log("vous etes majeur");
     
 } else {
     console.log("vous etes mineur");
